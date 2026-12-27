@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproperty - Property Management</title>
+    <link rel="stylesheet" href="../src/globals.css">
+    <style>
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 2rem;
+        }
+        
+        .welcome-message {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-radius: 4px;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>🏠 Reproperty</h1>
+        <p>Property Management Made Simple</p>
+    </header>
+
+    <div class="container">
+        <div class="welcome-message">
+            <h2>Welcome to Your Property Management Dashboard</h2>
+            <p>Your application has been successfully updated and is now ready to use!</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="property-card">
+                <h3>📋 Property Listing</h3>
+                <p>Manage all your properties in one centralized location. Add, edit, and track property information easily.</p>
+                <button class="btn">View Properties</button>
+            </div>
+
+            <div class="property-card">
+                <h3>💰 Financial Tracking</h3>
+                <p>Keep track of rental income, expenses, and financial performance across all your properties.</p>
+                <button class="btn btn-secondary">View Finances</button>
+            </div>
+
+            <div class="property-card">
+                <h3>👥 Tenant Management</h3>
+                <p>Manage tenant information, lease agreements, and communication all in one place.</p>
+                <button class="btn">Manage Tenants</button>
+            </div>
+
+            <div class="property-card">
+                <h3>🔧 Maintenance Requests</h3>
+                <p>Track and manage maintenance requests to keep your properties in excellent condition.</p>
+                <button class="btn btn-secondary">View Requests</button>
+            </div>
+        </div>
+
+        <footer style="text-align: center; margin-top: 3rem; padding: 2rem; color: #666;">
+            <p>Reproperty v1.0.0 | Built with ❤️ for property management</p>
+        </footer>
+    </div>
+</body>
+</html>
